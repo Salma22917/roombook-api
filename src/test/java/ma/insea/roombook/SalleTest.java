@@ -1,4 +1,4 @@
-﻿package ma.insea.roombook;
+package ma.insea.roombook;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import org.junit.jupiter.api.Test;
 class SalleTest{
