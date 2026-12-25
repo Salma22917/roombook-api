@@ -1,4 +1,4 @@
-﻿package ma.insea.roombook;
+package ma.insea.roombook;
 public record Salle(String nom, int capacite){
   public Salle{
     if(nom==null || nom.isBlank()) throw new IllegalArgumentException("Le nom de la salle est obligatoire");
